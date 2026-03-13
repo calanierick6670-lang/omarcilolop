@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Selección Boliviana de Fútbol</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background: linear-gradient(red, yellow, green);
+color:white;
+text-align:center;
+}
+
+header{
+background:black;
+padding:20px;
+}
+
+nav button{
+padding:10px;
+margin:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+section{
+padding:40px;
+}
+
+img{
+width:300px;
+margin:10px;
+border-radius:10px;
+}
+
+iframe{
+margin-top:20px;
+}
+
+form{
+background:rgba(0,0,0,0.6);
+padding:20px;
+display:inline-block;
+border-radius:10px;
+}
+
+input, textarea{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+</style>
+
+<script>
+
+function mostrar(seccion){
+document.getElementById("inicio").style.display="none";
+document.getElementById("historia").style.display="none";
+document.getElementById("mapa").style.display="none";
+document.getElementById("contacto").style.display="none";
+
+document.getElementById(seccion).style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Selección Boliviana de Fútbol</h1>
+
+<nav>
+<button onclick="mostrar('inicio')">Inicio</button>
+<button onclick="mostrar('historia')">Historia</button>
+<button onclick="mostrar('mapa')">Mapa</button>
+<button onclick="mostrar('contacto')">Contáctanos</button>
+</nav>
+
+</header>
+
+<section id="inicio">
+
+<h2>La Verde</h2>
+
+<img src="images.jpg">
+
+<br>
+
+<img src="download.jpg">
+
+<img src="images.png2.png">
+
+<h2>Video</h2>
+
+<iframe width="560" height="315"
+src="LA HISTORIA DE DIEGO MEDINA 🇧🇴⚽️.mp4"
+title="Seleccion Bolivia"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</section>
+
+<section id="historia" style="display:none">
+
+<h2>Historia</h2>
+
+<p>
+La Selección Boliviana de fútbol representa a Bolivia en las competiciones
+internacionales. Es conocida como "La Verde" por el color de su uniforme.
+</p>
+
+<p>
+El mayor logro del fútbol boliviano fue ganar la Copa América de 1963,
+torneo que se jugó en Bolivia. También fue subcampeón en la Copa América
+de 1997 y bolivia crecio como pais por eso mas que todo fue un gran avance para todoe el mundo bolivia se hizo reconocer pro el tema del ambito futbolistico mediante este caso bolivia fue una gran celebracion .
+</p>
+
+<p>
+Bolivia ha participado en tres Copas del Mundo: 1930, 1950 y 1994.
+Su estadio más importante es el Hernando Siles en la ciudad de La Paz,
+uno de los estadios más altos del mundo.
+</p>
+
+</section>
+
+<section id="mapa" style="display:none">
+
+<h2>Estadio Hernando Siles - La Paz</h2>
+
+<iframe
+src="https://www.google.com/maps?q=Estadio+Hernando+Siles+La+Paz&output=embed"
+width="600"
+height="450">
+</iframe>
+
+</section>
+
+<section id="contacto" style="display:none">
+
+<h2>Contáctanos</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo">
+
+<textarea placeholder="Mensaje para la selección boliviana"></textarea>
+
+<br>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+</body>
+</html>
